@@ -1,0 +1,29 @@
+<section class="organisation-section" id="projektorganisation" aria-labelledby="organisation-title">
+  <div class="wrap">
+    <div class="section-intro section-intro-center">
+      <div><p class="kicker">{{ .Site.Data.organisation.label }}</p><h2 id="organisation-title">{{ .Site.Data.organisation.heading_first }}<br><em>{{ .Site.Data.organisation.heading_emphasis }}</em></h2></div>
+      <p>{{ .Site.Data.organisation.intro }}</p>
+    </div>
+    <div class="org-layout">
+      <div class="org-card">
+        <p class="card-index">{{ .Site.Data.organisation.leader_label }}</p>
+        <div class="org-brand">
+          <div class="org-logo"><img src="{{ "images/partners/mint-system.svg" | relURL }}" alt="Logo Mint System" width="343" height="128" loading="lazy" decoding="async"></div>
+          <div><h3>{{ .Site.Data.organisation.leader_name }}</h3><p>{{ .Site.Data.organisation.leader_info }}</p></div>
+        </div>
+        <div class="org-divider"></div>
+        <p class="card-index">{{ .Site.Data.organisation.coleader_label }}</p>
+        <div class="org-brand">
+          <div class="org-logo"><img src="{{ "images/partners/comed-it-solutions.png" | relURL }}" alt="Logo COMED IT Solutions" width="1360" height="438" loading="lazy" decoding="async"></div>
+          <div><h3>{{ .Site.Data.organisation.coleader_name }}</h3><p>{{ .Site.Data.organisation.coleader_info }}</p></div>
+        </div>
+        <p class="org-note">{{ .Site.Data.organisation.open_note }}</p>
+      </div>
+      <div class="nrp-card">
+        <p class="card-index">{{ .Site.Data.organisation.nrp_label }}</p>
+        <h3>{{ .Site.Data.organisation.nrp_heading_first }}<br>{{ .Site.Data.organisation.nrp_heading_second }}</h3>
+        <p>{{ .Site.Data.organisation.nrp_text }}</p>
+      </div>
+    </div>
+  </div>
+</section>

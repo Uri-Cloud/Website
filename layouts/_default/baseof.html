@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Lang }}-CH">
+{{ partial "head.html" . }}
+<body class="uri-font-{{ .Site.Data.gestaltung.font_family }} uri-scale-{{ .Site.Data.gestaltung.font_scale }}">
+  {{ partial "icons.html" . }}
+  {{ partial "header.html" . }}
+  {{ block "main" . }}{{ end }}
+  {{ partial "footer.html" . }}
+  {{ partial "dialogs.html" . }}
+</body>
+</html>

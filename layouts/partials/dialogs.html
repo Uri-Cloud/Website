@@ -1,0 +1,38 @@
+<div id="persona-copy" hidden aria-hidden="true">
+  <div data-persona-copy="customer">
+    <span data-field="kicker">{{ .Site.Data.personas.customer_kicker }}</span>
+    <span data-field="title">{{ .Site.Data.personas.customer_title }}</span>
+    <span data-field="lead">{{ .Site.Data.personas.customer_lead }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.customer_problem_1 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.customer_problem_2 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.customer_problem_3 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.customer_chance_1 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.customer_chance_2 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.customer_chance_3 }}</span>
+  </div>
+  <div data-persona-copy="vendor">
+    <span data-field="kicker">{{ .Site.Data.personas.vendor_kicker }}</span>
+    <span data-field="title">{{ .Site.Data.personas.vendor_title }}</span>
+    <span data-field="lead">{{ .Site.Data.personas.vendor_lead }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.vendor_problem_1 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.vendor_problem_2 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.vendor_problem_3 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.vendor_chance_1 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.vendor_chance_2 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.vendor_chance_3 }}</span>
+  </div>
+  <div data-persona-copy="provider">
+    <span data-field="kicker">{{ .Site.Data.personas.provider_kicker }}</span>
+    <span data-field="title">{{ .Site.Data.personas.provider_title }}</span>
+    <span data-field="lead">{{ .Site.Data.personas.provider_lead }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.provider_problem_1 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.provider_problem_2 }}</span>
+    <span data-field="problem">{{ .Site.Data.personas.provider_problem_3 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.provider_chance_1 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.provider_chance_2 }}</span>
+    <span data-field="chance">{{ .Site.Data.personas.provider_chance_3 }}</span>
+  </div>
+</div>
+<dialog class="modal detail-dialog" id="persona-dialog" aria-labelledby="persona-dialog-title"><div class="modal-card"><div class="modal-head"><p class="kicker" id="persona-dialog-kicker">ZIELGRUPPE</p><button class="icon-button" type="button" data-close="persona-dialog" aria-label="Fenster schliessen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><div class="modal-persona-symbol" id="persona-dialog-symbol"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></div><h2 id="persona-dialog-title">Zielgruppe</h2><p class="modal-lead" id="persona-dialog-lead"></p><div class="modal-columns"><div><h3>Heute: Herausforderungen</h3><ul id="persona-dialog-problems"></ul></div><div><h3>Mit der Uri Cloud: Chancen</h3><ul id="persona-dialog-chances"></ul></div></div><p class="modal-note">Die Chancen beschreiben angestrebte Möglichkeiten, keine bereits erreichten Ergebnisse.</p><div class="modal-actions"><button class="btn btn-gold" type="button" id="persona-interest">Mitgestalten <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button class="text-button" type="button" data-close="persona-dialog">Zurück zur Grafik</button></div></div></dialog>
+
+  <dialog class="modal interest-dialog" id="interest-dialog" aria-labelledby="interest-dialog-title"><div class="modal-card"><div class="modal-head"><p class="kicker">MITMACHEN · DEMO-KONTAKT</p><button class="icon-button" type="button" data-close="interest-dialog" aria-label="Fenster schliessen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><div class="modal-persona-symbol green-symbol"><svg class="icon" aria-hidden="true"><use href="#i-handshake"/></svg></div><h2 id="interest-dialog-title">Gemeinsam mehr ermöglichen.</h2><p class="modal-lead">Wie möchtest du die Uri Cloud mitgestalten? Dieses Formular illustriert die spätere Beteiligung – es sendet nichts ab.</p><form id="interest-form"><div class="form-row"><label for="interest-name">Name <span>*</span></label><input type="text" id="interest-name" name="name" placeholder="Vorname Nachname" required maxlength="100" autocomplete="name"></div><div class="form-row"><label for="interest-email">E-Mail <span>*</span></label><input type="email" id="interest-email" name="email" placeholder="name@beispiel.ch" required autocomplete="email"></div><div class="form-row"><label for="interest-role">Ich interessiere mich als</label><select id="interest-role" name="role"><option>Unterstützer &amp; Förderpartner</option><option>Softwareanbieter &amp; Entwickler</option><option>IT- &amp; Infrastrukturprovider</option><option>Kunden &amp; Pilotpartner</option><option>Sonstiges Interesse</option></select></div><div class="form-row"><label for="interest-message">Deine Idee oder Frage</label><textarea id="interest-message" name="message" rows="3" maxlength="800" placeholder="Was würdest du gerne beitragen oder erfahren?"></textarea></div><p class="modal-note">Wichtig: Es handelt sich um eine reine Vorschau ohne Speicherung oder Übermittlung. Bitte keine echten persönlichen Daten eingeben.</p><button class="btn btn-gold form-submit" type="submit" disabled data-js-form>Demo absenden <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><p class="form-feedback" id="interest-feedback" role="status" aria-live="polite"></p></form></div></dialog>

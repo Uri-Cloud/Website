@@ -1,0 +1,29 @@
+<footer class="footer">
+  <div class="wrap footer-top">
+    <div><a href="#start" class="footer-brand">URI <span>CLOUD</span><span class="footer-brand-dot">.</span></a><p>{{ .Site.Data.footer.tagline_line_1 }}<br>{{ .Site.Data.footer.tagline_line_2 }}</p></div>
+    <div class="footer-nav"><a href="#projektbeschrieb">Vision</a><a href="#projektuebersicht">Projektübersicht</a><a href="#partizipation">Partizipation</a><a href="#projektorganisation">Projektorganisation</a><a href="#newsletter">Newsletter</a></div>
+    <div class="footer-meta"><strong>{{ .Site.Data.footer.project_type }}</strong><p>{{ .Site.Data.footer.project_summary_first }}<br>{{ .Site.Data.footer.project_summary_last }}</p><p>{{ .Site.Data.footer.preview_note }}</p></div>
+  </div>
+  <div class="wrap footer-partners" aria-label="Förderkontext und offene Partnerplätze">
+    <div class="footer-partner-group">
+      <h2>Im Rahmen der NRP gefördert</h2>
+      <div class="footer-logo-list footer-logo-list-funders">
+        <a class="footer-logo-link" href="https://www.ur.ch/" target="_blank" rel="noopener noreferrer" aria-label="Kanton Uri – offizielle Website">
+          <span class="partner-logo" data-logo="kanton-uri"><img src="{{ "images/partners/kanton-uri.webp" | relURL }}" alt="Kanton Uri" width="1280" height="553" loading="eager" decoding="async"><span class="partner-logo-fallback">KANTON <strong>URI</strong></span></span>
+        </a>
+        <a class="footer-logo-link" href="https://regiosuisse.ch/programme/nrp" target="_blank" rel="noopener noreferrer" aria-label="Neue Regionalpolitik – Informationen">
+          <span class="partner-logo" data-logo="nrp"><img src="{{ "images/partners/nrp.webp" | relURL }}" alt="Neue Regionalpolitik (NRP)" width="1400" height="921" loading="eager" decoding="async"><span class="partner-logo-fallback"><strong>nrp</strong><small>Neue Regionalpolitik</small></span></span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-partner-group">
+      <h2>Weitere mögliche Partner <span>Platzhalter – keine Zusammenarbeit bestätigt</span></h2>
+      <div class="footer-logo-list footer-logo-list-candidates" aria-label="Drei noch offene Partnerplätze">
+        <div class="partner-placeholder"><span class="partner-placeholder-count">01</span><span>Partnerplatz<br><strong>offen</strong></span></div>
+        <div class="partner-placeholder"><span class="partner-placeholder-count">02</span><span>Partnerplatz<br><strong>offen</strong></span></div>
+        <div class="partner-placeholder"><span class="partner-placeholder-count">03</span><span>Partnerplatz<br><strong>offen</strong></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom"><span>© Uri Cloud · Konzeptvorschau 2026</span><span>Aus Uri. Für Uri. Gemeinsam. <span aria-hidden="true">✳</span></span></div>
+</footer>

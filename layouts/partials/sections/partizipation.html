@@ -1,0 +1,44 @@
+<section class="participation-section" id="partizipation" aria-labelledby="participation-title">
+  <div class="wrap">
+    <div class="section-intro section-intro-center">
+      <p class="kicker">{{ .Site.Data.partizipation.label }}</p>
+      <h2 id="participation-title">{{ .Site.Data.partizipation.heading_first }}<br><em>{{ .Site.Data.partizipation.heading_emphasis }}</em></h2>
+      <p>{{ .Site.Data.partizipation.intro }}</p>
+    </div>
+    <div class="participation-grid">
+      <article class="participation-card">
+        <div class="participation-card-heading">
+          <span class="participation-illustration" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-partner-support"/></svg></span>
+          <h3>{{ .Site.Data.partizipation.card_1_title }}</h3>
+        </div>
+        <p>{{ .Site.Data.partizipation.card_1_text }}</p>
+        <button class="participation-link" type="button" data-interest="Unterstützer & Förderpartner">{{ .Site.Data.partizipation.card_1_cta }} <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="participation-card">
+        <div class="participation-card-heading">
+          <span class="participation-illustration" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-partner-software"/></svg></span>
+          <h3>{{ .Site.Data.partizipation.card_2_title }}</h3>
+        </div>
+        <p>{{ .Site.Data.partizipation.card_2_text }}</p>
+        <button class="participation-link" type="button" data-interest="Softwareanbieter & Entwickler">{{ .Site.Data.partizipation.card_2_cta }} <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="participation-card">
+        <div class="participation-card-heading">
+          <span class="participation-illustration" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-partner-infrastructure"/></svg></span>
+          <h3>{{ .Site.Data.partizipation.card_3_title }}</h3>
+        </div>
+        <p>{{ .Site.Data.partizipation.card_3_text }}</p>
+        <button class="participation-link" type="button" data-interest="IT- & Infrastrukturprovider">{{ .Site.Data.partizipation.card_3_cta }} <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="participation-card">
+        <div class="participation-card-heading">
+          <span class="participation-illustration" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-partner-customer"/></svg></span>
+          <h3>{{ .Site.Data.partizipation.card_4_title }}</h3>
+        </div>
+        <p>{{ .Site.Data.partizipation.card_4_text }}</p>
+        <button class="participation-link" type="button" data-interest="Kunden & Pilotpartner">{{ .Site.Data.partizipation.card_4_cta }} <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+    <p class="participation-note">{{ .Site.Data.partizipation.note }}</p>
+  </div>
+</section>

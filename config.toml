@@ -1,0 +1,27 @@
+baseURL = "https://uri-cloud.ch/" # Vor Livegang anpassen
+languageCode = "de-CH"
+title = "Uri Cloud"
+publishDir = "public"
+defaultContentLanguage = "de"
+defaultContentLanguageInSubdir = false
+disableKinds = ["RSS", "taxonomy", "term"]
+
+[languages]
+  [languages.de]
+    languageCode = "de-CH"
+    languageName = "Deutsch"
+    contentDir = "content/de"
+    weight = 1
+
+[params]
+  author = "Uri Cloud"
+  description = "Offenes digitales Ökosystem für regionale Wertschöpfung und digitale Souveränität im Kanton Uri."
+
+[outputs]
+  home = ["HTML"]
+
+[minify]
+  disableHTML = false
+  disableCSS = false
+  disableJS = false
+  disableSVG = false

@@ -1,0 +1,56 @@
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-main">
+    <h1 id="hero-title">{{ .Params.hero_line_1 }}<br><span class="hero-highlight"><span class="accent-underline">{{ .Params.hero_highlight }}</span> {{ .Params.hero_line_2 }}</span></h1>
+  </div>
+  <div class="hero-bottom">
+    <div class="hero-provenance">
+    <figure class="hero-drivers" aria-labelledby="hero-drivers-caption" aria-describedby="hero-drivers-note">
+      <div class="driver-pair">
+        <div class="driver-cell">
+          <p class="driver-label">{{ .Params.hero_driver_change }}</p>
+          <svg class="driver-chart" viewBox="0 0 180 80" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path class="driver-chart-guide" d="M8 75 L40 64 L66 70 L100 51 L126 58 L170 27"/>
+            <path class="driver-chart-change" d="M8 65 L40 52 L66 58 L100 36 L126 44 L170 10 M158 11 L170 10 L169 22"/>
+          </svg>
+        </div>
+        <div class="driver-cell">
+          <p class="driver-label">{{ .Params.hero_driver_sovereignty }}</p>
+          <svg class="driver-chart" viewBox="0 0 180 80" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path class="driver-cloud" d="M43 59 C17 59 17 26 43 25 C46 2 81 0 91 22 C113 8 139 23 139 43 C160 44 160 61 139 61 H43 Z"/>
+            <path class="driver-shield" d="M105 23 L130 31 V49 C130 64 117 73 105 77 C93 73 80 64 80 49 V31 Z"/>
+            <path class="driver-yellow" d="M105 31 L122 36 V49 C122 59 113 67 105 69 C97 67 88 59 88 49 V36 Z"/>
+            <path class="driver-ink-line" d="M95 49 L102 56 L116 41"/>
+          </svg>
+        </div>
+      </div>
+      <div class="driver-pair">
+        <div class="driver-cell">
+          <p class="driver-label">{{ .Params.hero_driver_resources }}</p>
+          <svg class="driver-chart" viewBox="0 0 180 80" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path class="driver-chart-resources" d="M8 20 H72 M8 42 H50 M8 64 H90"/>
+            <path class="driver-chart-gap" d="M88 20 H170 M66 42 H170 M106 64 H170"/>
+          </svg>
+        </div>
+        <div class="driver-cell">
+          <p class="driver-label">{{ .Params.hero_driver_knowhow }}</p>
+          <svg class="driver-chart" viewBox="0 0 180 80" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path class="driver-bulb" d="M72 58 V51 C72 44 62 39 62 26 C62 11 75 5 90 5 C105 5 118 11 118 26 C118 39 108 44 108 51 V58 Z"/>
+            <path class="driver-ink-line" d="M72 58 H108 V66 H72 Z M78 72 H102 M84 77 H96 M83 58 V37 L76 29 M97 58 V37 L104 29 M83 37 H97"/>
+            <path class="driver-ray" d="M46 26 H35 M54 10 L47 3 M134 26 H145 M126 10 L133 3"/>
+            <g class="driver-terminal"><circle cx="76" cy="29" r="2.6"/><circle cx="104" cy="29" r="2.6"/></g>
+          </svg>
+        </div>
+      </div>
+      <p class="sr-only" id="hero-drivers-note">Symbolische Veranschaulichung der Ausgangslage; keine Messwerte.</p>
+      <figcaption class="drivers-outcome" id="hero-drivers-caption">
+        <span class="drivers-context">{{ .Params.hero_driver_context }}</span>
+        <strong>{{ .Params.hero_driver_goal }}</strong>
+      </figcaption>
+    </figure>
+    </div>
+    <div class="hero-bottom-copy">
+      <p class="hero-lead">{{ .Params.hero_lead }}</p>
+      <a class="hero-discover" href="#konzept">Die Idee entdecken <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>

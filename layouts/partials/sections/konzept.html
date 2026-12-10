@@ -1,0 +1,64 @@
+<section class="concept-section wrap" id="konzept" aria-labelledby="concept-title">
+      <div class="concept-shell">
+        <div class="concept-heading">
+          <div><p class="kicker">{{ .Site.Data.konzept.label }}</p><h2 id="concept-title">{{ .Site.Data.konzept.heading_first }} <em>{{ .Site.Data.konzept.heading_emphasis }}</em> {{ .Site.Data.konzept.heading_last }}</h2></div>
+          <div class="concept-hint">{{ .Site.Data.konzept.hint }}</div>
+        </div>
+        <div class="diagram" id="diagram" data-state="today" aria-label="Interaktive Darstellung der drei Zielgruppen und ihrer Vernetzung durch die Uri Cloud"
+          data-today-kicker="{{ .Site.Data.konzept.phase_today_kicker }}" data-today-title="{{ .Site.Data.konzept.phase_today_title }}"
+          data-connecting-kicker="{{ .Site.Data.konzept.phase_connecting_kicker }}" data-connecting-title="{{ .Site.Data.konzept.phase_connecting_title }}"
+          data-future-kicker="{{ .Site.Data.konzept.phase_future_kicker }}" data-future-title="{{ .Site.Data.konzept.phase_future_title }}">
+          <div class="diagram-phase" aria-live="polite" aria-atomic="true">
+            <span class="diagram-phase-icon" aria-hidden="true"><svg class="icon phase-icon-today"><use href="#i-unlink"/></svg><svg class="icon phase-icon-future"><use href="#i-network"/></svg></span>
+            <span class="diagram-phase-copy"><small id="diagram-phase-kicker">{{ .Site.Data.konzept.phase_today_kicker }}</small><strong id="diagram-phase-title">{{ .Site.Data.konzept.phase_today_title }}</strong></span>
+          </div>
+          <div class="diagram-grid" aria-hidden="true"></div>
+          <svg class="connections" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+            <path class="mountain mountain-back" d="M0 535 85 479 133 504 232 423 296 476 374 410 445 478 515 430 593 482 680 417 750 468 838 407 930 474 1000 435"/>
+            <path class="mountain mountain-front" d="M0 569 112 522 179 545 275 492 350 529 466 482 522 518 624 477 707 522 820 466 915 513 1000 481"/>
+            <path class="network-shadow" d="M500 160 C500 251 500 316 500 369"/>
+            <path class="network-shadow" d="M340 430 C393 425 422 355 485 339"/>
+            <path class="network-shadow" d="M660 430 C607 425 578 355 515 339"/>
+            <path class="network-active" id="line-customer" pathLength="100" d="M500 160 C500 251 500 316 500 369"/>
+            <path class="network-active" id="line-vendor" pathLength="100" d="M340 430 C393 425 422 355 485 339"/>
+            <path class="network-active" id="line-provider" pathLength="100" d="M660 430 C607 425 578 355 515 339"/>
+            <circle class="line-point" cx="500" cy="160" r="5"/>
+            <circle class="line-point" cx="340" cy="430" r="5"/>
+            <circle class="line-point" cx="660" cy="430" r="5"/>
+            <g class="network-signals" id="signals">
+              <circle class="signal-dot" r="5"><animateMotion dur="3.8s" repeatCount="indefinite" path="M500 160 C500 251 500 316 500 369"/></circle>
+              <circle class="signal-dot" r="5"><animateMotion dur="4.3s" repeatCount="indefinite" path="M340 430 C393 425 422 355 485 339"/></circle>
+              <circle class="signal-dot" r="5"><animateMotion dur="4.7s" repeatCount="indefinite" path="M660 430 C607 425 578 355 515 339"/></circle>
+            </g>
+          </svg>
+          <button class="actor actor-customer" type="button" data-persona="customer" aria-label="Mehr zur Urner Wirtschaft und öffentlichen Hand erfahren">
+            <span class="actor-top"><span class="actor-more" aria-hidden="true"><svg class="icon"><use href="#i-mouse-pointer-click"/></svg><span class="actor-more-text">Mehr Infos</span></span></span>
+            <span class="actor-name">{{ .Site.Data.konzept.customer_name_first }} <span>{{ .Site.Data.konzept.customer_name_second }}</span></span>
+            <span class="actor-state actor-state-before"><span class="actor-key">{{ .Site.Data.konzept.customer_today_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.customer_today_bullet_1 }}</span><span>{{ .Site.Data.konzept.customer_today_bullet_2 }}</span></span></span>
+            <span class="actor-state actor-state-after"><span class="actor-phase-label">Neue Chance</span><span class="actor-key">{{ .Site.Data.konzept.customer_future_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.customer_future_bullet_1 }}</span><span>{{ .Site.Data.konzept.customer_future_bullet_2 }}</span></span></span>
+          </button>
+          <button class="actor actor-vendor" type="button" data-persona="vendor" aria-label="Mehr zu Softwareanbietern und Entwicklern erfahren">
+            <span class="actor-top"><span class="actor-more" aria-hidden="true"><svg class="icon"><use href="#i-mouse-pointer-click"/></svg><span class="actor-more-text">Mehr Infos</span></span></span>
+            <span class="actor-name">{{ .Site.Data.konzept.vendor_name_first }} <span>{{ .Site.Data.konzept.vendor_name_second }}</span></span>
+            <span class="actor-state actor-state-before"><span class="actor-key">{{ .Site.Data.konzept.vendor_today_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.vendor_today_bullet_1 }}</span><span>{{ .Site.Data.konzept.vendor_today_bullet_2 }}</span></span></span>
+            <span class="actor-state actor-state-after"><span class="actor-phase-label">Neue Chance</span><span class="actor-key">{{ .Site.Data.konzept.vendor_future_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.vendor_future_bullet_1 }}</span><span>{{ .Site.Data.konzept.vendor_future_bullet_2 }}</span></span></span>
+          </button>
+          <button class="actor actor-provider" type="button" data-persona="provider" aria-label="Mehr zu IT- und Infrastrukturprovidern erfahren">
+            <span class="actor-top"><span class="actor-more" aria-hidden="true"><svg class="icon"><use href="#i-mouse-pointer-click"/></svg><span class="actor-more-text">Mehr Infos</span></span></span>
+            <span class="actor-name">{{ .Site.Data.konzept.provider_name_first }} <span>{{ .Site.Data.konzept.provider_name_second }}</span></span>
+            <span class="actor-state actor-state-before"><span class="actor-key">{{ .Site.Data.konzept.provider_today_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.provider_today_bullet_1 }}</span><span>{{ .Site.Data.konzept.provider_today_bullet_2 }}</span></span></span>
+            <span class="actor-state actor-state-after"><span class="actor-phase-label">Neue Chance</span><span class="actor-key">{{ .Site.Data.konzept.provider_future_text }}</span><span class="actor-bullets"><span>{{ .Site.Data.konzept.provider_future_bullet_1 }}</span><span>{{ .Site.Data.konzept.provider_future_bullet_2 }}</span></span></span>
+          </button>
+          <div class="hub-slot">
+          <div class="hub-empty" id="hub-empty" role="img" aria-label="Die drei Zielgruppen sind noch nicht verbunden"><span class="hub-unlinked"><svg class="icon" aria-hidden="true"><use href="#i-unlink"/></svg></span></div>
+          <div class="hub" id="hub" aria-hidden="true"><div class="hub-orbit hub-orbit-one"></div><div class="hub-orbit hub-orbit-two"></div><div class="hub-inner"><span class="hub-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg></span><strong>URI <span>CLOUD</span></strong><small>{{ .Site.Data.konzept.hub_tagline }}</small><span class="hub-chips"><span>{{ .Site.Data.konzept.hub_chip_1 }}</span><span>{{ .Site.Data.konzept.hub_chip_2 }}</span><span>{{ .Site.Data.konzept.hub_chip_3 }}</span></span></div></div></div>
+          <span class="diagram-number" aria-hidden="true">46° 52′ N · 8° 38′ E</span>
+        </div>
+        <div class="slider-panel">
+          <div class="slider-topline"><div><p class="slider-eyebrow">{{ .Site.Data.konzept.slider_label }}</p><h3>{{ .Site.Data.konzept.slider_heading }}</h3></div></div>
+          <div class="slider-controls"><span class="slider-endpoint is-current" id="point-today">{{ .Site.Data.konzept.endpoint_today }}</span><label class="sr-only" for="activation-range">Uri Cloud aktivieren: 0 bis 100 Prozent</label><input id="activation-range" class="activation-range" type="range" min="0" max="100" value="0" step="1" aria-valuetext="Heute, Herausforderungen" style="--range-progress:0%"><span class="slider-endpoint" id="point-future">{{ .Site.Data.konzept.endpoint_future }}</span></div>
+          <div class="slider-footer"><button class="btn btn-gold" type="button" id="activate-button"><svg class="icon" aria-hidden="true"><use href="#i-lightning"/></svg><span id="activate-label">{{ .Site.Data.konzept.activation_button }}</span><svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+        </div>
+
+      </div>
+    </section>

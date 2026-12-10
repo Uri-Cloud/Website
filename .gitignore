@@ -1,0 +1,11 @@
+/public/
+/resources/_gen/
+/hugo
+/hugo.exe
+/hugo_stats.json
+/.hugo_build.lock
+/.env
+/.env.*
+/node_modules/
+/.vscode/
+.DS_Store
