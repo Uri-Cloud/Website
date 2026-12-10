@@ -1,6 +1,6 @@
 # Uri Cloud
 
-Interaktive Projektwebsite der Uri Cloud. Erstellt mit Hugo, HTML, CSS und JavaScript.
+Interaktive Projektwebsite der Uri Cloud. Erstellt mit Hugo, HTML, CSS und JavaScript. Dies ist ledglich ein erster konzetioneller Entwurf für eine mögliche Aussenpräsentation des NRP-Projektes Uri Cloud. 
 
 ## Entwicklung
 
